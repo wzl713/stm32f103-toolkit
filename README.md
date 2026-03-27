@@ -127,8 +127,8 @@ stm32f103-toolkit/
 
 > 做这个仓库的初衷很简单：电赛的时候找了很多代码，要么跑不起来，要么移植麻烦。干脆自己做一套，开箱即用的那种。
 
-- 📺 B站：[WZL Embedded](https://space.bilibili.com/YOUR_UID)
-- 📕 小红书：[WZL Embedded](https://www.xiaohongshu.com/user/profile/YOUR_ID)
+- 📺 B站：[WZL Embedded](https://space.bilibili.com/3546914723203833?spm_id_from=333.1007.0.0)
+- 📕 小红书：[WZL Embedded](https://www.xiaohongshu.com/user/profile/68527b0d000000001d008a43)
 - ⭐ 如果这个仓库帮到你了，点个 Star 是最大的支持
 
 ---
